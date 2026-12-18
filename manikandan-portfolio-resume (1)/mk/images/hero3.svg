@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380"><rect width="520" height="380" rx="24" fill="#0e1020"/><rect x="30" y="30" width="460" height="320" rx="16" fill="#171a36"/>
+<rect x="30" y="30" width="460" height="34" rx="16" fill="#1f2347"/><circle cx="52" cy="47" r="5" fill="#ff6b6b"/><circle cx="70" cy="47" r="5" fill="#ffd166"/><circle cx="88" cy="47" r="5" fill="#06d6a0"/>
+<rect x="30" y="64" width="46" height="286" fill="#13162f"/>
+<g font-family="Consolas,monospace" font-size="13"><text x="92" y="92" fill="#7c8cff">&lt;section</text><text x="168" y="92" fill="#c792ea">class=</text><text x="212" y="92" fill="#a5e075">"hero"</text><text x="262" y="92" fill="#7c8cff">&gt;</text>
+<text x="108" y="118" fill="#7c8cff">&lt;h1&gt;</text><text x="148" y="118" fill="#e8eaff">Hello World</text><text x="236" y="118" fill="#7c8cff">&lt;/h1&gt;</text>
+<text x="108" y="144" fill="#c792ea">const</text><text x="152" y="144" fill="#4fc3f7">app</text><text x="180" y="144" fill="#e8eaff">=</text><text x="196" y="144" fill="#a5e075">"portfolio"</text>
+<text x="108" y="170" fill="#c792ea">function</text><text x="166" y="170" fill="#ffd166">build</text><text x="200" y="170" fill="#e8eaff">() {</text>
+<text x="124" y="196" fill="#4fc3f7">render</text><text x="168" y="196" fill="#e8eaff">(skills);</text>
+<text x="108" y="222" fill="#e8eaff">}</text><text x="108" y="248" fill="#7c8cff">.card</text><text x="148" y="248" fill="#e8eaff">{</text>
+<text x="124" y="274" fill="#4fc3f7">border-radius</text><text x="206" y="274" fill="#e8eaff">:</text><text x="216" y="274" fill="#f78c6c">20px</text><text x="108" y="300" fill="#e8eaff">}</text><text x="92" y="326" fill="#7c8cff">&lt;/section&gt;</text></g>
+<g fill="#7c3aed" opacity=".25"><circle cx="440" cy="290" r="40"/></g><g fill="#2563eb" opacity=".25"><circle cx="410" cy="120" r="30"/></g></svg>
