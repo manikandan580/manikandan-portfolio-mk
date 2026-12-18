@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G. Manikandan | Web & Android Developer Portfolio</title>
+<meta name="description" content="Portfolio of G. Manikandan: Web Developer, Android Developer and AI/ML enthusiast from Tamil Nadu.">
+<meta property="og:title" content="G. Manikandan | Portfolio"><meta property="og:type" content="website">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet"></head>
+<body><div id="loader"><span></span></div>
+<nav class="navbar navbar-expand-lg fixed-top glass"><div class="container">
+<a class="navbar-brand fw-bold grad" href="#home" id="brand"></a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#m" aria-label="Menu"><i class="bi bi-list fs-2"></i></button>
+<div class="collapse navbar-collapse" id="m"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li><a class="nav-link" href="#about">About</a></li><li><a class="nav-link" href="#skills">Skills</a></li><li><a class="nav-link" href="#education">Education</a></li>
+<li><a class="nav-link" href="#projects">Projects</a></li><li><a class="nav-link" href="#contact">Contact</a></li>
+<li><button id="theme" class="btn btn-sm btn-outline-primary rounded-pill" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button></li></ul></div></div></nav>
+<header id="home" class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="container position-relative"><div class="row align-items-center g-5">
+<div class="col-lg-6"><span class="pill">Open to fresher roles</span>
+<h1 class="display-4 fw-bold mt-3">Hi, I'm <span class="grad" id="name"></span></h1>
+<h2 class="h3">I'm a <span id="type" class="grad"></span><span class="cursor">|</span></h2>
+<p class="lead text-muted my-3" id="intro"></p>
+<div class="d-flex flex-wrap gap-2 mb-4"><a class="btn btn-grad" id="resume" download><i class="bi bi-download"></i> Download Resume</a><a class="btn btn-outline-primary rounded-pill px-4" href="#projects">View Projects</a></div>
+<div class="d-flex gap-3 fs-4"><a id="gh" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a><a id="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a><a id="ml" aria-label="Email"><i class="bi bi-envelope-fill"></i></a></div></div>
+<div class="col-lg-6"><div class="slider" id="slider"></div></div></div></div></header>
+<main>
+<section id="about" class="py-5"><div class="container reveal"><h2 class="sec">About me</h2><div class="row g-4 align-items-center">
+<div class="col-lg-3 text-center" id="photo"></div><div class="col-lg-9"><p class="fs-5 text-muted" id="about-text"></p>
+<h3 class="h6 fw-bold mt-4">Career interests</h3><div id="interests"></div><h3 class="h6 fw-bold mt-3">Personal strengths</h3><div id="strengths"></div></div></div>
+<div class="row g-3 mt-3" id="counters"></div></div></section>
+<section id="skills" class="py-5 alt"><div class="container reveal"><h2 class="sec">Skills</h2><div class="row g-4" id="skill-list"></div></div></section>
+<section id="education" class="py-5"><div class="container reveal"><h2 class="sec">Education</h2><div class="row g-4" id="edu-list"></div></div></section>
+<section id="projects" class="py-5 alt"><div class="container reveal"><h2 class="sec">Projects</h2><div class="mb-4 d-flex flex-wrap gap-2" id="filters"></div><div class="row g-4" id="project-list"></div></div></section>
+<section id="contact" class="py-5"><div class="container reveal"><h2 class="sec">Contact</h2><div class="row g-3 mb-4" id="contact-cards"></div>
+<form id="cf" class="card-x p-4 col-lg-8 mx-auto"><h3 class="h5 mb-3">Send me a message</h3><div class="row g-3">
+<div class="col-md-6"><input class="form-control" id="cn" placeholder="Name" required></div><div class="col-md-6"><input class="form-control" id="ce" type="email" placeholder="Email" required></div>
+<div class="col-12"><input class="form-control" id="cs" placeholder="Subject" required></div><div class="col-12"><textarea class="form-control" id="cm" rows="4" placeholder="Message" required></textarea></div>
+<div class="col-12"><button class="btn btn-grad">Send message</button><small class="text-muted ms-2">Opens your email app</small></div></div></form></div></section>
+</main>
+<footer class="text-center py-4 text-muted small" id="foot"></footer>
+<button id="top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script><script src="js/script.js"></script></body></html>
